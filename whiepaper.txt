@@ -1,0 +1,1 @@
+1. A network that is built on top of bluetooth mesh but uses bluetooth to interact with the internet.
